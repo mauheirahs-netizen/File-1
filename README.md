@@ -1,8 +1,8 @@
 ﻿<!-- filepath: F:/Code/github-readme-template\README.md -->
-[![Followers](https://img.shields.io/github/followers/=Followers&style=flat-square)](https://github.com/thisisryanswift) [![Repos](https://img.shields.io/github/repo-size/=flat-square)](https://github.com/thisisryanswift)
+[![Followers](https://img.shields.io/github/followers/=Followers&style=flat-square)](https://github.com/:) [![Repos](https://img.shields.io/github/repo-size/=flat-square)](https://github.com/:)
 
 ## About
-馃憢 Hi, I'm thisisryanswift.
+馃憢 Hi, I'm :.
 
 
 
